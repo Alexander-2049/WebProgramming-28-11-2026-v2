@@ -1,5 +1,5 @@
 <li>
-    <h2><i class="{{ hero.icon }}"></i> <a href="{{ url_for('hero_detail', hero_slug=hero.slug) }}">{{ hero.hero_name }}</a></h2>
+    <h2><i class="{{ hero.icon }}"></i> <a href="{{ url_for('superheroes.hero_detail', hero_slug=hero.slug) }}">{{ hero.hero_name }}</a></h2>
     <p>{{ hero.description }}</p>
     <img width="250" src="{{ hero.image_url }}" alt="{{ hero.hero_name }}" />
 </li>
